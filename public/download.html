@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>下载 云朵果园 App · 治愈系手绘合成小游戏</title>
+  <link rel="icon" href="./icon-512.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100dvh;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #EAF6FF 0%, #FFF8EE 55%, #FFF2E2 100%);
+      color: #5D4037;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 20px;
+    }
+    .wx-tip {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: #5D4037;
+      color: #FFF8EE;
+      padding: 14px 18px;
+      font-size: 14px;
+      line-height: 1.5;
+      text-align: center;
+      z-index: 99;
+      box-shadow: 0 6px 20px rgba(93, 64, 55, 0.25);
+    }
+    .wx-tip strong { color: #FFD166; }
+    .card {
+      width: 100%;
+      max-width: 390px;
+      background: rgba(255, 252, 246, 0.94);
+      border: 2.5px solid #E8D5C4;
+      border-radius: 32px;
+      padding: 32px 24px 28px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(122, 92, 72, 0.12);
+    }
+    .icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      box-shadow: 0 12px 28px rgba(122, 92, 72, 0.18);
+      border: 3px solid #FFF;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 26px; font-weight: 800; letter-spacing: 1px; margin-bottom: 6px; }
+    .sub { font-size: 14px; color: #8D6E63; margin-bottom: 22px; }
+    .badges {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+    .badge {
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #FFF3E0;
+      border: 1px solid #F0D9C0;
+      color: #7A5C48;
+      font-weight: 600;
+    }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #6FD09C 0%, #4FB982 100%);
+      color: #FFFFFF;
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(79, 185, 130, 0.35);
+      margin-bottom: 12px;
+    }
+    .btn-secondary {
+      display: block;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 18px;
+      background: #FFF8EE;
+      border: 1.5px solid #E3CDB8;
+      color: #6D4C41;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .steps {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1.5px dashed #EBDAC8;
+      text-align: left;
+      font-size: 13px;
+      color: #8D6E63;
+      line-height: 1.8;
+    }
+    .steps b { color: #5D4037; }
+  </style>
+</head>
+<body>
+  <div id="wxTip" class="wx-tip">
+    微信内无法直接安装 App，请点击右上角 <strong>⋯</strong> 选择 <strong>「在浏览器打开」</strong> 即可一键安装！
+  </div>
+
+  <div class="card">
+    <img class="icon" src="./icon-512.png" alt="云朵果园图标" />
+    <h1>云朵果园</h1>
+    <p class="sub">清新治愈手绘风 · 休闲物理合成小游戏</p>
+
+    <div class="badges">
+      <span class="badge">安卓正式版 v1.0.2</span>
+      <span class="badge">仅 4.2 MB</span>
+      <span class="badge">离线无广告</span>
+    </div>
+
+    <a class="btn-primary" href="https://github.com/kktsd123/cloudy-orchard/releases/download/v1.0.2/CloudyOrchard-v1.0.2.apk">
+      一键下载安装安卓 App
+    </a>
+    <a class="btn-secondary" href="./">
+      不想下载？点这里直接在线玩
+    </a>
+
+    <div class="steps">
+      <div><b>安装小贴士（Android 手机）：</b></div>
+      <div>1. 点击上方绿色按钮下载安装包；</div>
+      <div>2. 下载完成后点击通知栏文件即可弹出安装；</div>
+      <div>3. 首次安装独立 App 如遇系统提示，勾选「允许」即可，桌面上会出现可爱的云朵图标。</div>
+    </div>
+  </div>
+
+  <script>
+    if (/MicroMessenger/i.test(navigator.userAgent)) {
+      document.getElementById('wxTip').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
