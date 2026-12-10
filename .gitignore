@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.npm-cache/
+release/
+*.log
+.DS_Store
+
+# Android local build artifacts & machine-specific paths
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
